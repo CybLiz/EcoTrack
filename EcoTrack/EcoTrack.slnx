@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="EcoDashboard/EcoDashboard.csproj" Id="7a2053a8-1050-41ad-93d7-c30b50136ed5" />
+  <Project Path="EcoTrackGateway/EcoTrackGateway.csproj" Id="edb4fea5-9faa-4f1d-a80e-ca85a553d354" />
   <Project Path="EnergyMicroService/EnergyMicroService.csproj" />
   <Project Path="TransportMicroService/TransportMicroService.csproj" />
   <Project Path="WasteMicroService/WasteMicroService.csproj" />

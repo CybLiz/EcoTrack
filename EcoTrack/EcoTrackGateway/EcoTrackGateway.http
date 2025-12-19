@@ -1,0 +1,6 @@
+@EcoTrackGateway_HostAddress = http://localhost:5265
+
+GET {{EcoTrackGateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
