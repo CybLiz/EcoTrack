@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "Nouveau profil",
+    "Projects": [
+      {
+        "Path": "EcoDashboard\\EcoDashboard.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "EcoTrackGateway\\EcoTrackGateway.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "EnergyMicroService\\EnergyMicroService.csproj",
+        "Action": "Start",
+        "DebugTarget": "EnergyMicroService"
+      },
+      {
+        "Path": "TransportMicroService\\TransportMicroService.csproj",
+        "Action": "Start",
+        "DebugTarget": "TransportMicroService"
+      },
+      {
+        "Path": "WasteMicroService\\WasteMicroService.csproj",
+        "Action": "Start",
+        "DebugTarget": "WasteMicroService"
+      }
+    ]
+  }
+]
