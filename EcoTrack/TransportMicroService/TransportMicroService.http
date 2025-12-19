@@ -1,0 +1,6 @@
+@TransportMicroService_HostAddress = http://localhost:5177
+
+GET {{TransportMicroService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

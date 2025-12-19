@@ -1,0 +1,6 @@
+@EnergyMicroService_HostAddress = http://localhost:5177
+
+GET {{EnergyMicroService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
